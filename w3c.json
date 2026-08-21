@@ -1,5 +1,7 @@
  {
-    "group":      [99375]
-,   "contacts":   ["pchampin"]
-,   "repo-type":  "rec-track"
+    "group": ["wg/dx", "tf/dx-tf-qb"],
+    "contacts": [
+      "pchampin"
+    ],
+    "repo-type":  "rec-track"
 }
